@@ -5,3 +5,5 @@
 [[Генерация тестовых данных | generate test data]]
 
 [[Theory Lab — журнал понимания | Theory-Lab]]
+
+[[Research Tracks — куда копать | Research-Tracks]]
