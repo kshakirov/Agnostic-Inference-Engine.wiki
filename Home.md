@@ -7,3 +7,5 @@
 [[Theory Lab — журнал понимания | Theory-Lab]]
 
 [[Research Tracks — куда копать | Research-Tracks]]
+
+[[STAT-GOF-001 — Как Normal проиграла проверку | STAT-GOF-001]]
