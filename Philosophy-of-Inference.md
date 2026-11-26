@@ -33,4 +33,4 @@ frequentist procedures describe the repeated behavior of estimators and tests.
 These are answers to different questions, not competing slogans.
 
 For the live Russian statement of the method, see
-[Учёба как игра в различение](PROCESS-001.md).
+[Учёба как игра в различение](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/PROCESS-001).

@@ -2,7 +2,7 @@
 
 This page is the public index of reproducible research results. It summarizes
 stable findings; unfinished derivations and working notes remain in the
-[Russian lab](Research-RU.md).
+[Russian lab](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/Research-RU).
 
 ## Parametric Inference
 

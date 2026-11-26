@@ -68,4 +68,4 @@ Interesting branches are recorded separately instead of silently replacing
 the main research line.
 
 The current state of these tracks is maintained in the
-[Russian working page](Research-and-Engineering-Methodology-RU.md).
+[Russian working page](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/Research-and-Engineering-Methodology-RU).

@@ -68,4 +68,4 @@ pure Rust/C++ core
 The production core must remain independent of NumPy, pandas, PostgreSQL, and
 any particular benchmark tool.
 
-For the live Russian engineering notes, see [Русская лаборатория](Home-RU.md).
+For the live Russian engineering notes, see [Русская лаборатория](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/Home-RU).

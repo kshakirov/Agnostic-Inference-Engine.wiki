@@ -5,7 +5,7 @@ a changelog and does not turn every temporary experiment into architecture.
 
 ## ADR registry
 
-- [ADR-001 — Separation of Estimation and Uncertainty Quantification](ADR-001-Estimation-and-Uncertainty.md) — Accepted, 2026-11-26.
+- [ADR-001 — Separation of Estimation and Uncertainty Quantification](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/ADR-001-Estimation-and-Uncertainty) — Accepted, 2026-11-26.
 
 ## Candidate decisions (not yet accepted)
 
@@ -26,4 +26,4 @@ Each ADR must state:
 - status: proposed, accepted, superseded, or rejected.
 
 The Russian investigation that produces these decisions remains in the
-[рабочей лаборатории](Home-RU.md).
+[рабочей лаборатории](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/Home-RU).

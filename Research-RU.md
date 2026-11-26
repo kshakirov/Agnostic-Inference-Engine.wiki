@@ -2,14 +2,14 @@
 
 ## Параметрический вывод
 
-- [Вся машина главы 9](PLAN-MLE-001.md)
-- [Пощупал Фишера руками](STAT-MLE-001.md)
+- [Вся машина главы 9](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/PLAN-MLE-001)
+- [Пощупал Фишера руками](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/STAT-MLE-001)
 - MLE, стандартные ошибки, интервалы и Вальд.
 
 ## Проверка моделей
 
-- [От сервера к модели](PLAN-LATENCY-001.md)
-- [Как Normal проиграла проверку](STAT-GOF-001.md)
+- [От сервера к модели](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/PLAN-LATENCY-001)
+- [Как Normal проиграла проверку](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/STAT-GOF-001)
 - ECDF, KS-расстояние и параметрический bootstrap.
 
 ## Непараметрика и сглаживание
@@ -28,13 +28,13 @@
 ## Системы и базы
 
 - Реальные latency сервера.
-- [Джейнс и статистика в PostgreSQL](SETUP-001.md)
+- [Джейнс и статистика в PostgreSQL](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/SETUP-001)
 - Будущее независимое ядро на Rust/C++ и тонкая PostgreSQL extension.
 
 ## Метод работы
 
-- [Учёба как игра в различение](PROCESS-001.md)
-- [Реестр инструментов](TOOLS-001.md)
+- [Учёба как игра в различение](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/PROCESS-001)
+- [Реестр инструментов](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/TOOLS-001)
 
 Это карта незакрытых и закрываемых направлений, а не список обещаний. Вывод
 переходит в английский Research только после воспроизводимой проверки.

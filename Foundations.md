@@ -9,12 +9,12 @@ questions before implementation begins:
 
 ## Pages
 
-- [Statistics Map](STATISTICS_MAP.md) — how empirical description,
+- [Statistics Map](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/STATISTICS_MAP) — how empirical description,
   parametric inference, model checking, nonparametric methods, regression, and
   Bayesian reasoning relate to one another.
-- [Philosophy of Inference](Philosophy-of-Inference.md) — the distinction
+- [Philosophy of Inference](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/Philosophy-of-Inference) — the distinction
   between an object, observations, a model, parameter estimates, and a claim.
-- [Research and Engineering Methodology](Research-and-Engineering-Methodology.md)
+- [Research and Engineering Methodology](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/Research-and-Engineering-Methodology)
   — how the project moves from a research question through a real experiment
   to architecture and implementation.
 

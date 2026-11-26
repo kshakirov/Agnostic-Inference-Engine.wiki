@@ -2,7 +2,7 @@
 
 **Status:** Accepted · **Date:** 2026-11-26 · **Track:** Engineering / Architecture
 
-**Reference:** [Statistics Map](STATISTICS_MAP.md), stages 2 and 3
+**Reference:** [Statistics Map](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/STATISTICS_MAP), stages 2 and 3
 
 ## 1. Context
 
@@ -42,7 +42,7 @@ Estimation produces a claim about the object. Uncertainty quantification investi
 
 **Статус:** принято · **Дата:** 2026-11-26 · **Направление:** инженерия / архитектура
 
-**Основание:** [Statistics Map](STATISTICS_MAP.md), этапы 2 и 3
+**Основание:** [Statistics Map](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/STATISTICS_MAP), этапы 2 и 3
 
 ## 1. Контекст
 

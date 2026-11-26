@@ -6,7 +6,7 @@ belong to Architecture, and general conclusions belong to Research.
 
 ## Synthetic Ground Truth
 
-See [test data generation](generate-test-data.md) and the [Fisher information experiment](STAT-MLE-001.md).
+See [test data generation](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/generate-test-data) and the [Fisher information experiment](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/STAT-MLE-001).
 
 - Controlled Gaussian samples for MLE, Fisher information, and estimator
   sampling distributions.
@@ -20,7 +20,7 @@ See [test data generation](generate-test-data.md) and the [Fisher information ex
 - KDE and regression over real latency data.
 
 The active protocol is documented in
-[PLAN-LATENCY-001](PLAN-LATENCY-001.md).
+[PLAN-LATENCY-001](https://github.com/kshakirov/Agnostic-Inference-Engine/wiki/PLAN-LATENCY-001).
 
 ## Regression Stands
 
