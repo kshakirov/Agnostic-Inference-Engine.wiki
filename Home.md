@@ -1,13 +1,13 @@
-# Agnostic-Inference-Engine Wiki
+# Agnostic Inference Engine
 
-Здесь лежат рабочие заметки, эксперименты и то, что удалось понять руками.
+Statistical inference tools built from first principles and tested against real server measurements.
 
-[[Генерация тестовых данных | generate test data]]
+[Русский вход](Home-RU.md) · [Repository](https://github.com/kshakirov/Agnostic-Inference-Engine) · [Issues](https://github.com/kshakirov/Agnostic-Inference-Engine/issues)
 
-[[Theory Lab — журнал понимания | Theory-Lab]]
-
-[[Research Tracks — куда копать | Research-Tracks]]
-
-[[STAT-GOF-001 — Как Normal проиграла проверку | STAT-GOF-001]]
-
-[[TOOLS-001 — Что уже лежит в ящике | TOOLS-001]]
+| Section | What belongs here |
+| --- | --- |
+| [Foundations](Foundations.md) | Statistics Map, philosophy of inference, and research methodology |
+| [Architecture](Architecture.md) | Current components and proposed design |
+| [Research](Research.md) | Research questions, findings, and tickets |
+| [Engineering Decisions](Engineering-Decisions.md) | Accepted decisions and their rationale |
+| [Experiments](Experiments.md) | Testbeds, protocols, data, and runs |
