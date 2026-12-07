@@ -5,6 +5,7 @@
   - [Research & Engineering Methodology](Research-and-Engineering-Methodology)
 - [Architecture](Architecture)
 - [Research](Research)
+  - [Theory Lab](Theory-Lab)
 - [Engineering Decisions](Engineering-Decisions)
   - [ADR-001](ADR-001-Estimation-and-Uncertainty)
 - [Experiments](Experiments)
