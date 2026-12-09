@@ -6,9 +6,9 @@ There is an unknown process $P$.
 
 It generates observations:
 
-$$
+```math
 P \longrightarrow X_1,\ldots,X_n
-$$
+```
 
 We observe only a finite sample.
 
@@ -27,11 +27,11 @@ What did we actually observe?
 - histogram
 - quantiles
 
-$$
+```math
 X_1,\ldots,X_n
 \longrightarrow
 \text{empirical description}
-$$
+```
 
 ---
 
@@ -39,31 +39,31 @@ $$
 
 The unknown object may be a parameter:
 
-$$
+```math
 \mu,\quad \sigma^2,\quad \theta
-$$
+```
 
 a distribution or density:
 
-$$
+```math
 F,\quad f
-$$
+```
 
 or a dependency:
 
-$$
+```math
 m(x)=E[Y\mid X=x]
-$$
+```
 
 General form:
 
-$$
+```math
 \text{sample}
 \longrightarrow
 \text{estimator}
 \longrightarrow
 \text{unknown object}
-$$
+```
 
 ---
 
@@ -89,9 +89,9 @@ Central question:
 
 Make a claim about the unknown process and ask whether the observations are compatible with it.
 
-$$
+```math
 H_0 \quad \text{vs} \quad H_1
-$$
+```
 
 Tools include:
 
@@ -116,13 +116,13 @@ Tools include:
 
 General form:
 
-$$
+```math
 \text{candidates}
 \longrightarrow
 \text{criterion}
 \longrightarrow
 \text{comparison / selection}
-$$
+```
 
 ---
 
@@ -138,19 +138,19 @@ Examples:
 
 For regression:
 
-$$
+```math
 m(x)=E[Y\mid X=x]
-$$
+```
 
 This branch leads toward one of the central research questions of the project:
 
-$$
+```math
 \text{Statistics}
 \longrightarrow
 ?
 \longrightarrow
 \text{Machine Learning}
-$$
+```
 
 What does Machine Learning actually add to statistical inference?
 
@@ -169,7 +169,7 @@ Purpose:
 
 Pipeline:
 
-$$
+```math
 \text{data}
 \rightarrow
 \text{Normal model}
@@ -179,7 +179,7 @@ $$
 \text{KS}
 \rightarrow
 \text{bootstrap}
-$$
+```
 
 ---
 
@@ -194,11 +194,11 @@ Purpose:
 
 Core structure:
 
-$$
+```math
 \text{estimate} + SE
 \rightarrow
 \text{Wald / p-value / CI / Power}
-$$
+```
 
 ---
 
@@ -206,13 +206,13 @@ $$
 
 Nonparametric density estimation:
 
-$$
+```math
 \hat f_h(x)
 =
 \frac{1}{nh}
 \sum_{i=1}^{n}
 K\left(\frac{x-X_i}{h}\right)
-$$
+```
 
 Purpose:
 
@@ -226,13 +226,13 @@ Bandwidth $h$ controls locality and can be selected using leave-one-out cross-va
 
 Target:
 
-$$
+```math
 m(x)=E[Y\mid X=x]
-$$
+```
 
 Estimator:
 
-$$
+```math
 \hat m_h(x)
 =
 \frac{
@@ -240,7 +240,7 @@ $$
 }{
 \sum_i K((x-X_i)/h)
 }
-$$
+```
 
 Purpose:
 
@@ -281,21 +281,21 @@ compare candidates
 
 For KDE we maximize leave-one-out log-likelihood:
 
-$$
+```math
 \max_h
 \frac{1}{n}
 \sum_i
 \log \hat f_{-i,h}(X_i)
-$$
+```
 
 For kernel regression we minimize leave-one-out prediction error:
 
-$$
+```math
 \min_h
 \frac{1}{n}
 \sum_i
 \left(Y_i-\hat m_{-i,h}(X_i)\right)^2
-$$
+```
 
 ---
 
@@ -303,7 +303,7 @@ $$
 
 For prediction:
 
-$$
+```math
 MSE
 =
 Bias^2
@@ -311,7 +311,7 @@ Bias^2
 Variance
 +
 \sigma^2
-$$
+```
 
 For bandwidth-based smoothing:
 
@@ -363,12 +363,12 @@ Object
 
 Central research question:
 
-$$
+```math
 \text{Statistics}
 \longrightarrow
 ?
 \longrightarrow
 \text{Machine Learning}
-$$
+```
 
 Models and methods are hypotheses and instruments, not assumed truths.
